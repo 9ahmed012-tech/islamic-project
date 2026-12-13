@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}   
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #000;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#fcfcfc;
+}
+h1 {
+    font-size: 24px;
+    color: #333;
+    margin: 15px;
+}
+ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+}
+nav a {
+    text-decoration: none;
+}
+.hero{
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F3E9D2;
+}
+.hero-text {
+    max-width: 75%;
+}
+.hero-image img {
+    width: 550px;
+    height: 470px;
+    border-radius: 10px;
+}
+
+#mosques {
+    text-align: center;
+    padding: 30px;
+    background-color: #05cbed;
+}
+
+.mosque-text {
+    margin-bottom: 25px;
+}
+
+.mosque-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.mosque-card-muhammad-ali,
+.mosque-card-al-azhar,
+.mosque-card-sultan-hassan {
+    width: 60%;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.mosque-card-muhammad-ali img,
+.mosque-card-al-azhar img,
+.mosque-card-sultan-hassan img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.mosque-card-muhammad-ali img:hover,
+.mosque-card-al-azhar img:hover,
+.mosque-card-sultan-hassan img:hover {
+    transform: scale(1.05);
+}
+
+.mosque-card h3 {
+    margin: 15px 0 8px;
+}
+
+.mosque-card p {
+    margin-bottom: 10px;
+}
+#landmarks{
+       text-align: center;
+    padding: 30px;
+}
+.landmark-text{
+     margin-bottom: 25px;
+}
+.landmark-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+}
+.landmark-alhambra,
+.landmark-taj-mahal,
+.landmark-sultan-ahmed{
+    width: 60%;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+.landmark-alhambra img,
+.landmark-sultan-ahmed img,
+.landmark-taj-mahal img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.landmark-card h3{
+     margin: 15px 0 8px;
+}
+.landmark-card p{
+     margin-bottom: 10px;
+}
+#videos {
+    text-align: center;
+    padding: 50px 30px;
+    background-color: rgb(80, 80, 198);
+}
+
+.video-intro {
+    margin-bottom: 30px;
+    color: white;
+}
+
+.video-container {
+    width: 70%;
+    margin: auto;
+}
+
+.video-container video {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+#audio {
+    text-align: center;
+    padding: 50px 30px;
+    background-color: #eee8d5;
+}
+
+.audio-intro {
+    margin-bottom: 30px;
+}
+
+.audio-container {
+    width: 60%;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.audio-container audio {
+    width: 100%;
+}
+
+#sources {
+    text-align: center;
+    padding: 50px 30px;
+    background-color: #d9e2dc;
+}
+
+#sources p {
+    margin-bottom: 25px;
+}
+
+#sources ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+}
+
+#sources li {
+    width: 60%;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+#sources a {
+    text-decoration: none;
+}
+#contact {
+    text-align: center;
+    padding: 50px 30px;
+    background-color: #f3e9d2;
+}
+
+#contact p {
+    margin-bottom: 25px;
+}
+
+#contact ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+}
+
+#contact li {
+    width: 60%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+#contact a {
+    text-decoration: none;
+    font-size: 20px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+}
+
+footer p {
+        color: white;
+}
+footer button{
+    background-color:rgb(255, 255, 255);
+    color: white;
+    font-size: 20px;
+    width: 250px;
+    border-radius: 15px ;
+    
+}
